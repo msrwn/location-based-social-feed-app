@@ -1,0 +1,5 @@
+{
+  "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJ1c2VyXzEyMyIsImlhdCI6MTczODc0OTcwMCwiZXhwIjoxNzM4NzUwNjAwfQ.new_mock_signature",
+  "refreshToken": "new_mock_refresh_token_def456uvw",
+  "expiresIn": 900
+}

@@ -1,0 +1,33 @@
+{
+  "data": [
+    {
+      "id": "post_001",
+      "content": "Best coffee in the area ☕",
+      "author": {
+        "id": "user_101",
+        "username": "coffeelover"
+      },
+      "latitude": 40.7129,
+      "longitude": -74.0061,
+      "distanceMeters": 120,
+      "createdAt": "2026-02-01T09:45:00Z"
+    },
+    {
+      "id": "post_002",
+      "content": "Quiet park for morning walks 🌳",
+      "author": {
+        "id": "user_102",
+        "username": "naturefan"
+      },
+      "latitude": 40.7134,
+      "longitude": -74.0054,
+      "distanceMeters": 300,
+      "createdAt": "2026-02-01T08:20:00Z"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "hasNextPage": false
+  }
+}

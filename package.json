@@ -1,0 +1,22 @@
+{
+  "name": "location-based-social-feed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monorepo for Location-Based Social Feed (Mobile + API)",
+  "scripts": {
+    "dev:api": "pnpm --filter @lsf/api dev",
+    "dev:mobile": "pnpm --filter @lsf/mobile start",
+    "ios": "pnpm --filter @lsf/mobile ios",
+    "android": "pnpm --filter @lsf/mobile android",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "build": "pnpm -r build"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1",
+    "@typescript-eslint/parser": "^6.13.2",
+    "@typescript-eslint/eslint-plugin": "^6.13.2"
+  }
+}
